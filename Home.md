@@ -1,78 +1,43 @@
-<h1 dir="ltr" style="text-align:center"><strong>Tốc độ đường truyền Internet wifi VNPT là bao nhiêu?</strong></h1>
+**Cách kiểm tra gói mạng wifi VNPT đang dùng**
+==============================================
 
-<p dir="ltr">Sở hữu tốc độ cao, đường truyền mượt nên các gói cước mạng wifi của VNPT đang chiếm được cảm tình của nhiều người. Nếu bạn quan tâm vấn đề <strong>tốc độ đường truyền Internet wifi VNPT</strong> là bao nhiêu? thì hãy theo dõi ngay bài viết sau để tìm được lời giải đáp thỏa đáng nhé!</p>
+Nắm được các **cách kiểm tra gói mạng wifi VNPT** đang dùng sẽ giúp bạn biết được tên của gói cước cáp quang, mức băng thông, giá thành, dung lượng… Hiểu được nhu cầu đó chúng tôi sẽ bật mí để khách hàng có thể thực hiện bất cứ lúc nào mình muốn.
 
-<p dir="ltr">➡️➡️➡️Tham khảo ngay&nbsp;<a href="https://fpttelecom.com/blog/cach-doi-mat-khau-wifi/"><span style="color:#FF0000"><span style="font-family:arial; font-size:10pt"><strong>cách đổi mật khẩu wifi tại nhà</strong></span></span></a><span style="color:rgb(0, 0, 0); font-family:arial; font-size:10pt"> đơn giản tại đây.</span></p>
+➡️➡️➡️Tham khảo ngay [**cách đổi pass wifi**](https://fpttelecom.com/blog/cach-doi-mat-khau-wifi/) đơn giản tại đây.
 
-<h2 dir="ltr"><strong>1. Giải đáp: Tốc độ đường truyền Internet wifi VNPT là bao nhiêu?</strong></h2>
+**1\. Kiểm tra gói mạng wifi VNPT bằng việc truy cập vào web thành viên**
+-------------------------------------------------------------------------
 
-<p dir="ltr">Dựa vào nhu cầu sử dụng của mỗi khách hàng mà nhà mạng sẽ tiến hành tư vấn cũng như lựa chọn và đăng ký một gói cước wifi sao cho phù hợp nhất. Mỗi gói cước mạng đều được VNPT quy định một tốc độ đường truyền và cước phí riêng biệt.&nbsp;</p>
+Bên dịch vụ VNPT sẽ gửi ngay thông tin tài khoản đăng nhập vào trang thành viên cho khách hàng khi đăng ký lắp đặt gói cước. Lúc này, bạn chỉ cần đầu tư chút thời gian truy cập vào trang địa chỉ dịch vụ cung cấp. Sau đó tiến hành nhập username (tài khoản) và password (mật khẩu). Tại đây, mọi thông tin sẽ hiển thị ra như gói mạng khách hàng sử dụng, tốc độ của đường truyền internet, thời gian thu phí dịch vụ mỗi tháng… Nhìn chung đây là cách kiểm tra gói mạng wifi VNPT đang dùng dễ dàng và nhanh chóng.
 
-<p dir="ltr" style="text-align:center"><span style="color:rgb(0, 0, 0); font-family:times new roman; font-size:14pt"><img src="https://lh6.googleusercontent.com/LhLVXbiojs8Ev6GJ8LIQk7dnGRy0arHdZBRcqaRXsISxUy8qGDs2xPpiO1GOz62hzKcjAJkonM9FTg8lqxZ05BH_Gr4GlkNSTZHck4K3RhYc1KuzcnhW74DExT94h7D_U6ZZ2zWhxy3Iuxq_3hFFRz8" style="height:421px; margin-left:0px; margin-top:0px; width:602px" /></span></p>
+![](https://lh3.googleusercontent.com/XZgi5AR_fT44SOn9VqD8zob5qlo4Z3TyO5l-gAi2veyAaqfOajQvrzB7ZthVfQUlSXn7pRLkiCEkR9r6KiLsNCxIGmbaHUuVinMvHgyQSExy_1cSH6s0hCnuuWWAuo8LPXLGKm3lICbX5MuEsYQaamg)
 
-<p dir="ltr" style="text-align:center">Tốc độ đường truyền Internet wifi VNPT luôn mạnh mẽ</p>
+Kiểm tra gói mạng wifi VNPT đơn với với truy cập trang thành viên
 
-<p dir="ltr">Đối với mạng internet VNPT khi khách hàng đăng ký tại nhà sẽ có 3 gói cước chính. Bao gồm Home1, Home2 và Home3 để bạn thoải mái lựa chọn và sử dụng. Tham khảo thông tin về tốc độ đường truyền của 3 gói cước này như sau:</p>
+**2\. Kiểm tra gói mạng wifi VNPT qua hệ thống Modem**
+------------------------------------------------------
 
-<div dir="ltr">
-<table>
-	<tbody>
-		<tr>
-			<td>
-			<p dir="ltr">Tên gói cước mạng</p>
-			</td>
-			<td>
-			<p dir="ltr">Tốc độ đường truyền&nbsp;</p>
-			</td>
-		</tr>
-		<tr>
-			<td>
-			<p dir="ltr">Home 1</p>
-			</td>
-			<td>
-			<p dir="ltr">30Mbps</p>
-			</td>
-		</tr>
-		<tr>
-			<td>
-			<p dir="ltr">Home 2</p>
-			</td>
-			<td>
-			<p dir="ltr">40Mbps&nbsp;</p>
-			</td>
-		</tr>
-		<tr>
-			<td>
-			<p dir="ltr">Home 3</p>
-			</td>
-			<td>
-			<p dir="ltr">50Mbps&nbsp;</p>
-			</td>
-		</tr>
-		<tr>
-			<td>
-			<p dir="ltr">Home 5</p>
-			</td>
-			<td>
-			<p dir="ltr">80Mbps</p>
-			</td>
-		</tr>
-	</tbody>
-</table>
-</div>
+Ngoài _**cách kiểm tra gói mạng wifi VNPT**_ bằng việc truy cập vào trang thành viên thì bạn cũng có thể truy cập vào hệ thống Modem. Cách này sẽ giúp khách hàng kiểm tra cước Internet một cách đầy đủ, chi tiết. Bạn chỉ cần làm theo hướng dẫn sau:
 
-<h2 dir="ltr"><strong>2. Hướng dẫn kiểm tra tốc độ đường truyền Internet wifi VNPT</strong></h2>
+*   Đầu tiên bạn tiến hành truy cập vào địa chỉ web theo địa chỉ: 192.168.1.1.
+    
+*   Đăng nhập tài khoản và mật khẩu Username: admin và Password: admin.
+    
+*   Nhấn vào phần Data rate tiến hành xem gói cước wifi bạn đang dùng.
+    
 
-<p dir="ltr">Trước khi tiến hành đăng ký mạng nhân viên VNPT đã cung cấp rất chi tiết thông tin về tốc độ đường truyền về gói cước mà bạn sử dụng. Tuy nhiên, nhiều khách hàng vẫn tò mò muốn kiểm tra xem tốc độ đường truyền của gói cước mình đang dùng có giống như trong hợp đồng. Thấu hiểu nhu cầu đó, VNPT hướng dẫn khách hàng cách kiểm tra như sau:&nbsp;</p>
+➡️➡️➡️Xem thêm giải ip [**192.168.11**](https://fpttelecom.com/blog/192-168-1-1-la-gi/) của FPT tại đây nhé.
 
-<p dir="ltr">Bạn sử dụng Speedtest của hãng VNPT Vinaphone và bắt đầu truy cập địa chỉ speedtest-vtn-com-vn/. Khi đã truy cập thành công, trang web sẽ chủ động dò tìm ISP cho bạn và dẫn đến một server được đặt gần nơi ISP. Mục đích nhằm thực hiện bài kiểm tra tốc độ đường truyền và cho kết quả nhanh trong &ldquo;nháy mắt&rdquo;.&nbsp;</p>
+**3\. Kiểm tra gói mạng wifi VNPT thông qua hợp đồng ký kết với nhà mạng**
+--------------------------------------------------------------------------
 
-<p dir="ltr">➡️➡️➡️Xem thêm bài viết&nbsp;<a href="https://fpttelecom.com/blog/192-168-1-1-la-gi/"><span style="color:#FF0000"><strong><span style="font-family:arial; font-size:10pt">192.168.1.1 Là Gì? Nguyên Nhân &amp; Cách Khắc Phục Lỗi Không Thể Đăng Nhập?</span></strong></span></a></p>
+Theo tìm hiểu, nhà cung cấp mạng thường khuyến khích khách hàng kiểm tra thông tin mạng liên tục để bảo vệ quyền lợi. Mọi người chỉ cần kiểm tra thông qua hợp đồng đã ký kết với nhà mạng VNPT, phiếu bàn giao… Hoặc liên hệ trực tiếp với nhân viên tổng đài CSKH theo cách: Gọi (Mã tỉnh) + 119 để được hỗ trợ kiểm tra.
 
-<p dir="ltr" style="text-align:center"><span style="color:rgb(0, 0, 0); font-family:times new roman; font-size:14pt"><img src="https://lh3.googleusercontent.com/Q1XALNpNHV9H2LfbsOtTt4jz0mEKMRASVwF9hPPhL8iHVt08N1ndmIHCiY2RaFZX2Nn6506z7sdG8YbUgBcv1_Sc6jPcMwLI4uv9wXaf1e_-GcHwrbI9AAHf4WuVGTiS5fsai7prmvaKLuWikhx4Nb2dRT6DQfYBYk8O55zJjZwyHg8HBbGISahurw" style="height:405px; margin-left:0px; margin-top:0px; width:602px" /></span></p>
+![](https://lh4.googleusercontent.com/m_5fcP5KV8EUAYc1OcgVaT9pQU-YbUK8Df35KHJOdz0B56bvGZiVpuk0q_x0CJvZ3vRKrx2iJn6qOo2-gLyxNaT810k2AbH3JQHolxECY8vymvLTu9htbpLNu4iJH0ncauE7tdmeDu515S-DGeDR7BA)​
 
-<p dir="ltr" style="text-align:center">Kiểm tra thông số tốc độ đường truyền Internet VNPT đơn giản</p>
+Liên hệ với nhà mạng để kiểm tra gói mạng bạn đang dùng
 
-<p dir="ltr">Dành một chút thời gian là khách hàng có thể tự mình kiểm tra <u>tốc độ đường truyền Internet wifi VNPT</u> đang dùng hoàn toàn miễn phí. Nhưng khi lựa chọn điểm test bạn cần lưu ý chọn trong nước và nên kiểm tra vào buổi tối. Thời điểm này số lượng người truy cập mạng ít sẽ cho kết quả nhanh và chính xác cao hơn.</p>
+**4\. Lời kết:** 
+-----------------
 
-<p dir="ltr">Như vậy bạn đã biết tốc độ đường truyền Internet wifi VNPT là bao nhiêu rồi chứ? Chúc quý khách có những giây phút trải nghiệm tuyệt vời, ấn tượng khi đăng ký gói mạng VNPT. Liên hệ ngay&nbsp;<a href="https://twitter.com/fpttelecomvn"><span style="color:#FF0000"><span style="font-family:arial; font-size:10pt"><strong>công ty cp viễn thông fpt</strong></span></span></a><span style="color:rgb(0, 0, 0); font-family:arial; font-size:10pt"> để được hỗ trợ nhé.</span></p>
+Hy vọng với những cách kiểm tra gói mạng wifi VNPT đang dùng sẽ hữu ích với khách hàng. Trong trường hợp gặp phải sự cố, khách hàng có thể liên hệ ngay với tới nhà mạng VNPT nhằm đảm bảo đường truyền luôn trơn tru, ổn định. Tuyệt đối không làm ảnh hưởng tới thời gian giải trí cũng như quá trình làm việc của bạn. Liên hệ [**công ty viễn thông fpt**](https://twitter.com/fpttelecomvn) để được hỗ trợ 24/7 nhé.
